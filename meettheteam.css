@@ -6,9 +6,11 @@ there are definitely some properties you should add!*/
       height: 100%;
     }
     body {
-       width: 800px;
+       max-width: 800px;
+       width: 100%;
+       margin: 0 auto;
        height: 100%;
-       margin-left: 23%;
+       box-sizing: border-box;
     }
 
     header {
@@ -20,18 +22,17 @@ there are definitely some properties you should add!*/
         font-size: 28px;
         display: block;
         text-align: center;
-        position: relative;
-
     }
     nav {
-        margin-left: 25%;
-}
+        text-align: center;
     }
     nav ul {
-        padding: ;
-        float: left;
-        border-bottom: ;
+        display: inline-flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px;
         list-style-type: none;
+        margin: 0;
     }
     nav li {
         float: left;
@@ -64,9 +65,31 @@ there are definitely some properties you should add!*/
         list-style-type: none;
     }
     footer {
-        width: 790px;
+        width: 100%;
         background-color:;
         color:;
         clear: both;
         display: block;
+    }
+
+    img {
+        max-width: 100%;
+        display: block;
+        margin: 10px auto;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 0 10px;
+      }
+      header {
+        font-size: 22px;
+      }
+      nav li {
+        float: none;
+      }
+      section {
+        width: 100%;
+        float: none;
+      }
     }
